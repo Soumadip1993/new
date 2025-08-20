@@ -1,0 +1,139 @@
+codes:
+
+//reverse and palindrome: 
+
+package default_;
+
+
+public class newClass {
+
+	public static void main(String[] args) {
+		
+		String s="Dpod5565__89800_0##";
+		
+		String s2= s.replaceAll("[^a-zA-Z$]", "");
+		String s3="";
+		
+		for(int i=s2.toCharArray().length-1; i>=0;i--)
+		{
+			s3+=s2.toCharArray()[i];
+		}
+		
+		if(s2.equalsIgnoreCase(s3))
+			System.out.println("palindrome");
+		else
+			System.out.println("not palindrome");
+		
+		}
+
+	}
+
+//Anagram
+
+package default_;
+
+
+public class newClass {
+
+	public static void main(String[] args) {
+		
+		String s1="soumaadip";
+		String s2="diapsouma";
+		String s3="";
+		for(char c: s1.toCharArray())
+		{
+			for(char d: s2.toCharArray())
+			{
+				if(String.valueOf(c).equalsIgnoreCase(String.valueOf(d)))
+				{
+					s3+=d;
+					break;
+				}
+			}
+		}
+		System.out.println(s3);
+		
+		if(s1.equalsIgnoreCase(s3) && s2.length()==s3.length())
+			System.out.println("ANAGRAM");
+		
+		else
+			System.out.println("NOT ANAGRAM");
+		
+		
+		
+		}
+
+
+	}
+
+
+//occurance of char
+package default_;
+
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+public class newClass {
+
+	public static void main(String[] args) {
+		
+		String s1="janaki";
+		Map<String, Integer> mp= new HashMap<>();
+		for(char a: s1.toCharArray())
+		{
+			int count=0;
+			for(char b: s1.toCharArray())
+			{
+				if(String.valueOf(a).equalsIgnoreCase(s1.valueOf(b)))
+				{
+					count+=1;
+				}
+			}
+			mp.put(String.valueOf(a), count);
+		}
+		
+		System.out.println(mp);
+	
+			
+		
+		
+		}
+
+
+	}
+
+
+
+//first no duplicate char 
+package default_;
+
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+public class newClass {
+
+	public static void main(String[] args) {
+		
+		String s1="aanffdd";
+		for(char c: s1.toCharArray())
+		{
+			if(s1.indexOf(c)==s1.lastIndexOf(c))
+			{
+				System.out.println(c);
+				break;
+			}
+		}
+	
+			
+		
+		
+		}
+
+
+	}
+
+
+
+
